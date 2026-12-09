@@ -26,9 +26,9 @@ A runtime home and interior design application built in Unity HDRP. Users draw a
 
 | Project | What it is | Stack |
 |---|---|---|
+| **[HEARTLOOM: The Fractured Kingdom](https://github.com/solospecter-dev/heartloom-showcase)** | Top-down dark-fantasy action roguelite with a story campaign: 4 regions, 5 bosses, seeded roguelite runs, all UI built from code (in development; formerly Pixel Myth). [Code showcase →](https://github.com/solospecter-dev/heartloom-showcase) | Unity · C# · Python |
 | **DWG Direct** | Native DWG reader for Unity that works at runtime and in the editor, built for CAD-to-3D workflows | C# · Unity |
 | **TreeForge** | Procedural tree generator for Maya: 9 tree types, seed-driven variation, solved UVs and optimized geometry | Python · OpenMaya 2.0 |
-| **Pixel Myth: The Fractured Kingdom** | Top-down pixel-art fantasy roguelite with a story campaign (in development) | Unity · C# |
 
 ## ⚙️ Pipeline scripts
 
