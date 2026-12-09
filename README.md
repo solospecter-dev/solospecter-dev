@@ -6,6 +6,7 @@ I build the tools that sit between 3D art and the engine: procedural geometry, C
 
 - 🔭 Currently **3D Designer & Technical Artist** at Global Info Cloud
 - 💼 Open to **Unity Technical Artist / Unity Developer** roles (remote, hybrid or on-site)
+- 🎮 Play my game: **[HEARTLOOM on itch.io](https://solospecter.itch.io/heartloom)**
 - 📫 solospecter404@gmail.com
 
 ---
@@ -20,7 +21,7 @@ At Global Info Cloud I work on a Unity HDRP home and interior design application
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[HEARTLOOM: The Fractured Kingdom](https://github.com/solospecter-dev/heartloom-showcase)** | Top-down dark-fantasy action roguelite with a story campaign: 4 regions, 5 bosses, seeded roguelite runs, all UI built from code (in development; formerly Pixel Myth). [Code showcase →](https://github.com/solospecter-dev/heartloom-showcase) | Unity · C# · Python |
+| **[HEARTLOOM: The Fractured Kingdom](https://solospecter.itch.io/heartloom)** | Top-down dark-fantasy action roguelite with a story campaign: 4 regions, 5 bosses, seeded roguelite runs, all UI built from code (in development; formerly Pixel Myth). [Play on itch.io →](https://solospecter.itch.io/heartloom) · [Code showcase →](https://github.com/solospecter-dev/heartloom-showcase) | Unity · C# · Python |
 | **DWG Direct** | Native DWG reader for Unity that works at runtime and in the editor, built for CAD-to-3D workflows | C# · Unity |
 | **TreeForge** | Procedural tree generator for Maya: 9 tree types, seed-driven variation, solved UVs and optimized geometry | Python · OpenMaya 2.0 |
 
