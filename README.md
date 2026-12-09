@@ -10,15 +10,9 @@ I build the tools that sit between 3D art and the engine: procedural geometry, C
 
 ---
 
-## 🏠 Home Designer: Unity HDRP (Global Info Cloud)
+## 🏠 Current work
 
-A runtime home and interior design application built in Unity HDRP. Users draw a floor plan in 2D and get a fully furnished, walkable 3D home. My work on it:
-
-- **Procedural architecture**: walls with shared partitions and room snapping, wall openings and niches (Clipper-based 2D booleans), door and window reveals, multi-shape staircase generator (straight / L / U, auto-fit to storey height, floor-hole cut), ceiling pattern generator
-- **Procedural furniture and lighting**: sofa generator with several sofa types, surface-mounted LED profile lights with procedural meshes and tube area lights, IES Lighting Toolkit that generates photometric `.ies` files checked against real manufacturer spec sheets
-- **CAD import**: DXF/DWG floor plans brought in as a layered underlay, with a layer panel and a measurement tool
-- **Runtime tools**: 3D transform gizmo with snapping and increments, SketchUp-style orbit and zoom camera, viewport view modes (custom HDRP shader plus AO overlay pass), UI Toolkit (UXML) interface
-- **Content pipeline**: 1,200+ item furniture catalog driven by JSON, AssetBundle download queue and caching served from Cloudflare R2, live floor-plan sharing between host and viewers over WebSocket
+At Global Info Cloud I work on a Unity HDRP home and interior design application, building procedural geometry, CAD (DXF/DWG) import, runtime editing tools, lighting tools and the asset pipeline behind it.
 
 ---
 
