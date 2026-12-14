@@ -23,7 +23,7 @@ At Global Info Cloud I work on a Unity HDRP home and interior design application
 |---|---|---|
 | **[HEARTLOOM: The Fractured Kingdom](https://solospecter.itch.io/heartloom)** | Top-down dark-fantasy action roguelite with a story campaign: 4 regions, 5 bosses, seeded roguelite runs, all UI built from code (in development; formerly Pixel Myth). [Play on itch.io →](https://solospecter.itch.io/heartloom) · [Code showcase →](https://github.com/solospecter-dev/heartloom-showcase) | Unity · C# · Python |
 | **DWG Direct** | Native DWG reader for Unity that works at runtime and in the editor, built for CAD-to-3D workflows | C# · Unity |
-| **TreeForge** | Procedural tree generator for Maya: 9 tree types, seed-driven variation, solved UVs and optimized geometry | Python · OpenMaya 2.0 |
+| **[Sylvara](https://github.com/solospecter-dev/Sylvara)** | Free procedural tree generator plug-in for Maya (formerly TreeForge): species and concept presets, light-driven grow mode, branch editing, seasons, falling leaves and forests, with PBR materials for Arnold and V-Ray. [Showcase and download →](https://github.com/solospecter-dev/Sylvara) | Python · OpenMaya 2.0 · Cython |
 
 ## ⚙️ Pipeline scripts
 
